@@ -1,0 +1,54 @@
+.hero {
+  background: linear-gradient(135deg,#020617,#0f172a,#1e293b);
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-top: 15px;
+}
+
+.container {
+  width: 85%;
+  margin: auto;
+  padding: 60px 0;
+  text-align: center;
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  width: 280px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.vision {
+  background:#f1f5f9;
+  padding:70px 20px;
+  text-align:center;
+}
+
+.vision h2 {
+  margin-bottom:15px;
+}

@@ -1,0 +1,102 @@
+.admin-container{
+  padding:40px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+h2{
+  margin-bottom:30px;
+  color:white;
+}
+
+.form-card{
+  width:400px;
+  padding:30px;
+  background:white;
+  border-radius:16px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.1);
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+input{
+  padding:12px;
+  border-radius:8px;
+  border:1px solid #cbd5e1;
+  font-size:14px;
+}
+
+.file-label{
+  padding:12px;
+  background:#f1f5f9;
+  border-radius:8px;
+  text-align:center;
+  cursor:pointer;
+  border:1px dashed #94a3b8;
+}
+
+button{
+  padding:12px;
+  border:none;
+  border-radius:8px;
+  background:#0f172a;
+  color:white;
+  font-weight:600;
+  cursor:pointer;
+  transition:.3s;
+}
+
+button:hover{
+  background:#1e293b;
+}
+
+.error{
+  color:#dc2626;
+  font-size:13px;
+  font-weight:500;
+}
+
+.list-section{
+  width:400px;
+  margin-top:30px;
+}
+
+.ipo-row{
+  background:#f9fafb;
+  padding:12px;
+  border-radius:8px;
+  margin-bottom:10px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.company{
+  font-size:12px;
+  color:#6b7280;
+}
+
+.actions button{
+  margin-left:6px;
+  padding:6px 8px;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.edit{
+  background:#f59e0b;
+  color:white;
+}
+
+.delete{
+  background:#dc2626;
+  color:white;
+}
+
+.error{
+  color:#dc2626;
+  font-size:13px;
+}

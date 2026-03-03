@@ -1,0 +1,42 @@
+.contact-hero {
+  background: linear-gradient(135deg,#020617,#1e293b);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 60px;
+  flex-wrap: wrap;
+}
+
+.contact-info {
+  color: white;
+  width: 300px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  width: 350px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.contact-form button {
+  background: #38bdf8;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}

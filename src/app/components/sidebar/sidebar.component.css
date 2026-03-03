@@ -1,0 +1,26 @@
+.sidebar{
+  width:220px;
+  height:100vh;
+  background:#020617;
+  color:white;
+  padding:20px;
+}
+
+.logo{
+  color:#38bdf8;
+  margin-bottom:30px;
+}
+
+nav a{
+  display:block;
+  color:white;
+  text-decoration:none;
+  padding:12px;
+  margin-bottom:10px;
+  border-radius:8px;
+  transition:.3s;
+}
+
+nav a:hover{
+  background:#1e293b;
+}

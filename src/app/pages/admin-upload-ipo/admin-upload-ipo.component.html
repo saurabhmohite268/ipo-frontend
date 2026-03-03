@@ -1,0 +1,51 @@
+<div class="admin-container">
+
+  <h2>📊 IPO Manager</h2>
+
+  <div class="form-card">
+
+    <input type="text"
+           placeholder="Company Name"
+           [(ngModel)]="company" />
+
+    <input type="text"
+           placeholder="IPO Title"
+           [(ngModel)]="name" />
+
+    <label class="file-label">
+      {{ selectedFile?.name || 'Choose PDF' }}
+      <input type="file" (change)="onFileChange($event)" hidden />
+    </label>
+
+    <div class="error" *ngIf="errorMsg">
+      {{ errorMsg }}
+    </div>
+
+    <button (click)="uploadOrUpdate()" [disabled]="uploading">
+      {{ editingIpo ? 'Update IPO' : 'Upload IPO' }}
+    </button>
+
+  </div>
+
+  <div class="list-section">
+
+    <div class="ipo-row"
+         *ngFor="let ipo of ipos">
+
+      <div>
+        <strong>{{ipo.name}}</strong>
+        <div class="company">{{ipo.company}}</div>
+      </div>
+
+      <div class="actions">
+        <button class="edit"
+                (click)="editIpo(ipo)">✏</button>
+        <button class="delete"
+                (click)="deleteIpo(ipo._id)">🗑</button>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

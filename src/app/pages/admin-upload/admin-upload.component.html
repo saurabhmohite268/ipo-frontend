@@ -1,0 +1,53 @@
+<div class="admin-container">
+
+  <h2>📊 Equity Reports Manager</h2>
+
+  <div class="form-card">
+
+    <input type="text"
+           placeholder="Company Name"
+           [(ngModel)]="company" />
+
+    <input type="text"
+           placeholder="Report Title"
+           [(ngModel)]="name" />
+
+    <label class="file-label">
+      {{ selectedFile?.name || 'Choose PDF' }}
+      <input type="file" (change)="onFileChange($event)" hidden />
+    </label>
+
+    <div class="error" *ngIf="errorMsg">
+      {{ errorMsg }}
+    </div>
+
+    <button (click)="editingReport ? updateReport() : uploadReport()">
+      {{ editingReport ? 'Update Report' : 'Upload Report' }}
+    </button>
+
+  </div>
+
+  <!-- Reports List -->
+
+  <div class="list-section">
+
+    <div class="ipo-row"
+         *ngFor="let r of reports">
+
+      <div>
+        <strong>{{r.name}}</strong>
+        <div class="company">{{r.company}}</div>
+      </div>
+
+      <div class="actions">
+        <button class="edit"
+                (click)="editReport(r)">✏</button>
+        <button class="delete"
+                (click)="deleteReport(r._id)">🗑</button>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
