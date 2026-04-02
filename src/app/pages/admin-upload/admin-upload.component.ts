@@ -27,7 +27,7 @@ export class AdminUploadComponent implements OnInit {
   }
 
   loadReports() {
-    this.http.get<any[]>('http://localhost:5000/api/reports')
+    this.http.get<any[]>('https://ipo-backend-qg3n.onrender.com/api/reports')
       .subscribe(res => this.reports = res);
   }
 
@@ -92,7 +92,7 @@ export class AdminUploadComponent implements OnInit {
     formData.append('name', this.name);
     formData.append('pdf', this.selectedFile);
 
-    this.http.post('http://localhost:5000/api/upload-report', formData)
+    this.http.post('https://ipo-backend-qg3n.onrender.com/api/upload-report', formData)
       .subscribe(() => {
         this.resetForm();
         this.loadReports();
@@ -118,7 +118,7 @@ export class AdminUploadComponent implements OnInit {
     }
 
     this.http.put(
-      `http://localhost:5000/api/reports/${this.editingReport._id}`,
+      `https://ipo-backend-qg3n.onrender.com/api/reports/${this.editingReport._id}`,
       formData
     ).subscribe(() => {
       this.resetForm();
@@ -129,7 +129,7 @@ export class AdminUploadComponent implements OnInit {
   deleteReport(id: any) {
     if (!confirm("Are you sure?")) return;
 
-    this.http.delete(`http://localhost:5000/api/reports/${id}`)
+    this.http.delete(`https://ipo-backend-qg3n.onrender.com/api/reports/${id}`)
       .subscribe(() => this.loadReports());
   }
 

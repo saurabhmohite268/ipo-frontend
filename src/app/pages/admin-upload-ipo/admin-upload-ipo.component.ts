@@ -28,7 +28,7 @@ export class AdminUploadIpoComponent implements OnInit {
   }
 
   loadIpos() {
-    this.http.get<any[]>('http://localhost:5000/api/ipos')
+    this.http.get<any[]>('https://ipo-backend-qg3n.onrender.com/api/ipos')
       .subscribe(res => this.ipos = res);
   }
 
@@ -83,8 +83,8 @@ export class AdminUploadIpoComponent implements OnInit {
     this.uploading = true;
 
     const request = this.editingIpo
-      ? this.http.put(`http://localhost:5000/api/ipos/${this.editingIpo._id}`, formData)
-      : this.http.post('http://localhost:5000/api/upload-report-ipo', formData);
+      ? this.http.put(`https://ipo-backend-qg3n.onrender.com/api/ipos/${this.editingIpo._id}`, formData)
+      : this.http.post('https://ipo-backend-qg3n.onrender.com/api/upload-report-ipo', formData);
 
     request.subscribe({
       next: () => {
@@ -111,7 +111,7 @@ export class AdminUploadIpoComponent implements OnInit {
     if (!confirm("Are you sure you want to delete this IPO?"))
       return;
 
-    this.http.delete(`http://localhost:5000/api/ipos/${id}`)
+    this.http.delete(`https://ipo-backend-qg3n.onrender.com/api/ipos/${id}`)
       .subscribe(() => this.loadIpos());
   }
 
