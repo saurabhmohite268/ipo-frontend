@@ -11,11 +11,11 @@ export class ApiService {
   constructor(private http: HttpClient) {}
 
   getIPOs() {
-    return this.http.get(`${this.apiUrl}/ipos`);
+    return this.http.get(`${this.apiUrl}/api/ipos`);
   }
 
   getReports() {
-    return this.http.get(`${this.apiUrl}/reports`);
+    return this.http.get(`${this.apiUrl}/api/reports`);
   }
   
 }

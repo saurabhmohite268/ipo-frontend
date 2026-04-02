@@ -26,7 +26,7 @@ export class EquityReportsComponent implements OnInit{
   }
 
   openPdf(url:string){
-    this.selectedPdf=url;
+    this.selectedPdf = url; 
   }
 
   closeViewer(){
